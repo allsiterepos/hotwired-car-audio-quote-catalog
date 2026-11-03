@@ -48087,7 +48087,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 569.89,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "Incl. w/kit",
@@ -49160,14 +49161,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 311.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "99-7809B",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 311.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "99-2009",
@@ -51439,7 +51442,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 91.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXTC-BM1",
@@ -51593,14 +51597,16 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 168.56,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "95-9313B",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 209.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-35",
@@ -51658,14 +51664,16 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 168.56,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "95-9313B",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 209.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-35",
@@ -51716,14 +51724,16 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 168.56,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "95-9313B",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 209.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-54",
@@ -51781,14 +51791,16 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 168.56,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "95-9313B",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 209.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-54",
@@ -51941,14 +51953,16 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 168.56,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "95-9313B",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 209.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-54",
@@ -52006,14 +52020,16 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 168.56,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "95-9313B",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 209.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-54",
@@ -54863,14 +54879,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 361.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "99-3018S",
         "name": "Other Kit",
         "category": "dash_kit",
         "retail": 361.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "VB-1",
@@ -54931,7 +54949,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 361.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "VB-1",
@@ -54954,7 +54973,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 361.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "VB-1",
@@ -54977,7 +54997,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 292.5,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "VB-1",
@@ -55000,7 +55021,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 361.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "VB-1",
@@ -55998,7 +56020,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 72.86,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -56958,7 +56981,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 55.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -56988,7 +57012,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -57025,7 +57050,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -57791,7 +57817,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 64.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -57960,7 +57987,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 77.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -59453,7 +59481,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 34.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "70-1856",
@@ -59490,7 +59519,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 402.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-VET1",
@@ -60169,7 +60199,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 43,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       }
     ],
     "Chevrolet|Equinox|2018|w/8-inch Scrn \u2013 RPO code IO5/IO6": [
@@ -60178,7 +60209,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 43,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       }
     ],
     "Chevrolet|Equinox|2019-20|RPO IOR Radio": [
@@ -60187,7 +60219,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 43,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "AXDIS-GMLN31",
@@ -60224,7 +60257,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 43,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "AXDIS-GMLN30",
@@ -61844,7 +61878,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 44.2,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "VB-12",
@@ -61867,7 +61902,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 44.2,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GMLN9",
@@ -61911,7 +61947,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 44.2,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GMLN10",
@@ -61948,7 +61985,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 44.2,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-GMLN31",
@@ -61985,7 +62023,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 44.2,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-GMLN30",
@@ -62953,7 +62992,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -62990,7 +63030,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -64316,7 +64357,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 64.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -64827,7 +64869,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -64864,7 +64907,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -65467,7 +65511,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -65504,7 +65549,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -66489,7 +66535,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 55.54,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GMLN10",
@@ -66526,7 +66573,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 55.54,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-GMLN31",
@@ -66556,7 +66604,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 55.54,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GMLN9",
@@ -67692,7 +67741,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 787.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXSWC-2",
@@ -68677,7 +68727,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-CH13",
@@ -69692,7 +69743,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 71.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-CH13",
@@ -70457,7 +70509,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 787.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXSWC-2",
@@ -70480,7 +70533,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 787.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXSWC-2",
@@ -70503,7 +70557,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 787.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXSWC-2",
@@ -70656,7 +70711,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 471.66,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -70679,7 +70735,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 471.66,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -70702,7 +70759,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 66.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -70725,7 +70783,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 66.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -70755,7 +70814,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 66.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-52",
@@ -70843,7 +70903,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-CH13",
@@ -70975,7 +71036,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 53.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-CH5",
@@ -71067,7 +71129,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 66.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -71090,7 +71153,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 66.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -71120,7 +71184,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 66.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-52",
@@ -71208,7 +71273,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-CH13",
@@ -72638,7 +72704,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 41.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -73004,7 +73071,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 41.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -73593,7 +73661,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 30,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "95-6521B",
@@ -73623,7 +73692,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 56.72,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "VB-12",
@@ -73660,7 +73730,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 56.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-6515",
@@ -73690,7 +73761,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 56.02,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-6515",
@@ -73720,7 +73792,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 53.14,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "VB-12",
@@ -73752,7 +73825,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 51.94,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-6",
@@ -73784,7 +73858,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 102.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "AXTC-FD3",
@@ -73846,7 +73921,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 67.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-6",
@@ -74262,7 +74338,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 45.44,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXTC-FD3",
@@ -74763,7 +74840,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "70-5524",
@@ -74800,7 +74878,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "70-5524",
@@ -74837,7 +74916,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "70-5524",
@@ -74920,7 +75000,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       }
     ],
     "Ford|Edge|2021-23|": [
@@ -75209,7 +75290,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "VB-1",
@@ -75232,7 +75314,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 249.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-FOC",
@@ -75276,7 +75359,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "AXTC-FOC",
@@ -75336,7 +75420,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 249.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-FOC",
@@ -76018,7 +76103,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "VB-1",
@@ -76041,7 +76127,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "AXA2B-FD1",
@@ -79115,7 +79202,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 67.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-6",
@@ -79138,7 +79226,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 67.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-6",
@@ -81898,7 +81987,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 98.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "70-5524",
@@ -81921,7 +82011,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 194.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-FOC",
@@ -81960,7 +82051,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 98.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "70-5524",
@@ -83245,7 +83337,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 64.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -83458,7 +83551,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 55.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -84389,7 +84483,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -84426,7 +84521,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -85203,7 +85299,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 64.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -85406,7 +85503,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -85443,7 +85541,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -85512,7 +85611,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.42,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "VB-12",
@@ -85528,7 +85628,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.42,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "AXDIS-GMLN31",
@@ -85565,7 +85666,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 111.42,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "AXDIS-GMLN30",
@@ -86285,7 +86387,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -86322,7 +86425,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 479.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -91491,7 +91595,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 24.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-70",
@@ -91537,7 +91642,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 24.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-78",
@@ -91885,7 +91991,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 67.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-78",
@@ -93302,7 +93409,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "KA-3",
@@ -93325,7 +93433,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "70-7306",
@@ -93509,7 +93618,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "KA-3",
@@ -93525,7 +93635,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "70-7306",
@@ -94076,7 +94187,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 90.06,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "KA-3",
@@ -95418,7 +95530,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 64.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-2",
@@ -96266,7 +96379,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 103.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -96509,7 +96623,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 71.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-CH13",
@@ -96850,7 +96965,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 86.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -96880,7 +96996,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 86.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-52",
@@ -96924,7 +97041,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-CH13",
@@ -97218,7 +97336,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 81.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-52",
@@ -97327,7 +97446,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 71.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-CH13",
@@ -97496,7 +97616,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 45.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-6524",
@@ -97549,7 +97670,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 45.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-6524",
@@ -97639,7 +97761,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 181.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-11",
@@ -97722,7 +97845,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 51.42,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-6511-JK",
@@ -97801,7 +97925,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 181.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-52",
@@ -97917,7 +98042,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 51.42,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-6511-JK",
@@ -98935,7 +99061,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 111.6,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "70-7307",
@@ -98965,7 +99092,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 111.6,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "70-7306",
@@ -99523,7 +99651,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 97.96,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-80",
@@ -99560,7 +99689,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 97.96,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-HK3",
@@ -99597,7 +99727,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 97.96,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "70-7306",
@@ -99793,7 +99924,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 442.17,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXSWC-2",
@@ -100637,7 +100769,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "VB-1",
@@ -100653,7 +100786,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 58.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "AXDIS-LR82",
@@ -106914,7 +107048,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 74.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-36",
@@ -106944,7 +107079,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 74.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "VB-1",
@@ -110025,7 +110161,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 86.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-14",
@@ -112574,7 +112711,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 34.28,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-72",
@@ -122250,7 +122388,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 61.86,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-6524",
@@ -127277,7 +127416,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 51.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-TY1",
@@ -127321,7 +127461,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 51.99,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "HRN-24",
@@ -129441,7 +129582,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 135.14,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "possible"
       },
       {
         "sku": "HRN-57",
