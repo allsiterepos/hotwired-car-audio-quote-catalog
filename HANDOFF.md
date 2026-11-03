@@ -12,7 +12,9 @@ This repo is where the HW quote-builder bot leaves finished deliverables. The HW
 
 ## Current handoff
 
-Pending: `final`, in `handoff/2026-11-03-final/` (see the README.md in that folder). Supersedes `radio-first` and includes it, plus the fixed black-only kit rule and a rebuilt fallback catalog. md5 `041595124a376939c187da3fea49b9b5`, 804600 bytes. Built on radio-first (md5 `dd24c5fb96f97465538bf973b345c59d`). The live page is md5 `57fe4dfe6d2ed8ec1fd7d3217055cf01`, 724,710 bytes.
+Pending: `dash-mod`, in `handoff/2026-11-03-dash-mod/` (see the README.md in that folder). Adds the dash-modification note on the kit card, the quote line and the quote text. md5 `e0915c4ad681b78d27cd9f8276efe66e`, 805777 bytes. Built on the live `final` page (md5 `041595124a376939c187da3fea49b9b5`, 804600 bytes).
+
+Previous: final, `handoff/2026-11-03-final/`, md5 `041595124a376939c187da3fea49b9b5`, 804600 bytes, live.
 
 Superseded (not published): radio-first, `handoff/2026-11-03-radio-first/`, md5 `dd24c5fb96f97465538bf973b345c59d`.
 
@@ -24,10 +26,10 @@ Before that: bundle8 (`handoff/2026-10-28-bundle8/`), bundle7 (`handoff/2026-10-
 
 The site repo is a full app. Static pages live under `public/`.
 
-| Files (in `handoff/2026-11-03-final/`) | md5 | Bytes | Destination in `hotwiredcaraudio-site` | Status |
+| Files (in `handoff/2026-11-03-dash-mod/`) | md5 | Bytes | Destination in `hotwiredcaraudio-site` | Status |
 |---|---|---|---|---|
-| `index.html` | `041595124a376939c187da3fea49b9b5` | 804600 | `public/quote/index.html` | staged, waiting for PULL |
-| `Hotwired-Quote-Builder.html` | `041595124a376939c187da3fea49b9b5` | 804600 | `public/quote/Hotwired-Quote-Builder.html` | staged, waiting for PULL |
+| `index.html` | `e0915c4ad681b78d27cd9f8276efe66e` | 805777 | `public/quote/index.html` | staged, waiting for PULL |
+| `Hotwired-Quote-Builder.html` | `e0915c4ad681b78d27cd9f8276efe66e` | 805777 | `public/quote/Hotwired-Quote-Builder.html` | staged, waiting for PULL |
 
 The two quote-builder files are byte-identical twins, so both rows carry the same md5 and byte count.
 
