@@ -12,18 +12,18 @@ This repo is where the HW quote-builder bot leaves finished deliverables. The HW
 
 ## Current handoff
 
-Pending: `rename-allsiterepos`, in `handoff/2026-10-28-rename-allsiterepos/` (see the README.md in that folder). Only the jsDelivr owner in the two quote-builder files changes (`TheReeferGarden` becomes `allsiterepos`). Paste the prompt only AFTER the GitHub account rename is done.
+Pending: `antenna-adapter`, in `handoff/2026-11-03-antenna-adapter/` (see the README.md in that folder). Picking an aftermarket radio now auto-adds one $10 "Antenna Adapter" line (removed on keep-factory), like the LOC on the factory path. Built on the live page (md5 `57fe4dfe6d2ed8ec1fd7d3217055cf01`, 724,710 bytes).
 
-Previous: bundle8, md5 `647bce0a57edc87dece9e7ed3ea3688d`, 724,716 bytes, in `handoff/2026-10-28-bundle8/` (matches the site repo main when this was staged).
+Previous: rename-allsiterepos, md5 `57fe4dfe6d2ed8ec1fd7d3217055cf01`, 724,710 bytes, live. Folder `handoff/2026-10-28-rename-allsiterepos/`.
 
-Before that: bundle7, md5 `cbf260374807a4aa63cc8d194f307b38`, 724,128 bytes, live (verified 2026-10-28). Folder `handoff/2026-10-28-bundle7/`.
+Before that: bundle8 (`handoff/2026-10-28-bundle8/`), bundle7 (`handoff/2026-10-28-bundle7/`).
 
 The site repo is a full app. Static pages live under `public/`.
 
-| Files (in `handoff/2026-10-28-rename-allsiterepos/`) | md5 | Bytes | Destination in `hotwiredcaraudio-site` | Status |
+| Files (in `handoff/2026-11-03-antenna-adapter/`) | md5 | Bytes | Destination in `hotwiredcaraudio-site` | Status |
 |---|---|---|---|---|
-| `index.html` | `57fe4dfe6d2ed8ec1fd7d3217055cf01` | 724,710 | `public/quote/index.html` | staged, waiting for the rename |
-| `Hotwired-Quote-Builder.html` | `57fe4dfe6d2ed8ec1fd7d3217055cf01` | 724,710 | `public/quote/Hotwired-Quote-Builder.html` | staged, waiting for the rename |
+| `index.html` | `9cc6316ac42252216a68f79d519c05f6` | 726,368 | `public/quote/index.html` | staged, waiting for PULL |
+| `Hotwired-Quote-Builder.html` | `9cc6316ac42252216a68f79d519c05f6` | 726,368 | `public/quote/Hotwired-Quote-Builder.html` | staged, waiting for PULL |
 
 The two quote-builder files are byte-identical twins, so both rows carry the same md5 and byte count.
 
