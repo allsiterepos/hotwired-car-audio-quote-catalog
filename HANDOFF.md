@@ -12,7 +12,9 @@ This repo is where the HW quote-builder bot leaves finished deliverables. The HW
 
 ## Current handoff
 
-Pending: `antenna-adapter`, in `handoff/2026-11-03-antenna-adapter/` (see the README.md in that folder). Picking an aftermarket radio now auto-adds one $10 "Antenna Adapter" line (removed on keep-factory), like the LOC on the factory path. Built on the live page (md5 `57fe4dfe6d2ed8ec1fd7d3217055cf01`, 724,710 bytes).
+Pending: `radio-first`, in `handoff/2026-11-03-radio-first/` (see the README.md in that folder). Supersedes `antenna-adapter` and includes it: $10 auto Antenna Adapter, customer picks the radio before the dash kit (kits filtered to the radio's DIN size, best fit pre-selected), and black-only dash kits when a black version is on file. md5 `dd24c5fb96f97465538bf973b345c59d`, 732192 bytes. Built on the live page (md5 `57fe4dfe6d2ed8ec1fd7d3217055cf01`, 724,710 bytes).
+
+Superseded (not published): antenna-adapter, `handoff/2026-11-03-antenna-adapter/`, md5 `9cc6316ac42252216a68f79d519c05f6`.
 
 Previous: rename-allsiterepos, md5 `57fe4dfe6d2ed8ec1fd7d3217055cf01`, 724,710 bytes, live. Folder `handoff/2026-10-28-rename-allsiterepos/`.
 
@@ -22,8 +24,8 @@ The site repo is a full app. Static pages live under `public/`.
 
 | Files (in `handoff/2026-11-03-antenna-adapter/`) | md5 | Bytes | Destination in `hotwiredcaraudio-site` | Status |
 |---|---|---|---|---|
-| `index.html` | `9cc6316ac42252216a68f79d519c05f6` | 726,368 | `public/quote/index.html` | staged, waiting for PULL |
-| `Hotwired-Quote-Builder.html` | `9cc6316ac42252216a68f79d519c05f6` | 726,368 | `public/quote/Hotwired-Quote-Builder.html` | staged, waiting for PULL |
+| `index.html` | `dd24c5fb96f97465538bf973b345c59d` | 732192 | `public/quote/index.html` | staged, waiting for PULL |
+| `Hotwired-Quote-Builder.html` | `dd24c5fb96f97465538bf973b345c59d` | 732192 | `public/quote/Hotwired-Quote-Builder.html` | staged, waiting for PULL |
 
 The two quote-builder files are byte-identical twins, so both rows carry the same md5 and byte count.
 
