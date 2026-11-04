@@ -55976,7 +55976,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -56153,7 +56154,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 89.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GLMLN29",
@@ -56197,7 +56199,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 89.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-GMLN29",
@@ -56234,7 +56237,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 89.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GM44",
@@ -59181,7 +59185,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GMLN9",
@@ -59232,7 +59237,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GMLN10",
@@ -59269,7 +59275,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-GMLN31",
@@ -59306,7 +59313,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-GMLN30",
@@ -62718,14 +62726,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -62776,14 +62786,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -62862,14 +62874,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -62906,14 +62920,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -63579,14 +63595,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -63630,14 +63648,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -63709,14 +63729,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -63983,14 +64005,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXGMLN-10",
@@ -64020,14 +64044,16 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "GMK325BM",
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXGMLN-09",
@@ -64175,7 +64201,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -64825,7 +64852,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -65467,7 +65495,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -72697,7 +72726,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 339.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "95-6551",
@@ -73064,7 +73094,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 339.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "95-6551",
@@ -82884,7 +82915,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GMLN9",
@@ -82935,7 +82967,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDI-GMLN10",
@@ -82972,7 +83005,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-GMLN31",
@@ -83009,7 +83043,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXDIS-GMLN30",
@@ -83046,7 +83081,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -83090,7 +83126,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -84108,7 +84145,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -84152,7 +84190,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -84277,7 +84316,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -84314,7 +84354,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "108-GM1G",
@@ -84446,7 +84487,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -85211,7 +85253,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXGMLN-10",
@@ -85241,7 +85284,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "AXGMLN-09",
@@ -85466,7 +85510,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -86343,7 +86388,8 @@
         "name": "Double DIN Kit",
         "category": "dash_kit",
         "retail": 39.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "DP-3003",
@@ -135373,7 +135419,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "99-9013HG",
@@ -135417,7 +135464,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "99-9013HG",
@@ -135440,7 +135488,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "99-9013HG",
@@ -135463,7 +135512,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "99-9013HG",
@@ -135486,7 +135536,8 @@
         "name": "Single DIN Kit",
         "category": "dash_kit",
         "retail": 79.0,
-        "laborNote": null
+        "laborNote": null,
+        "mod": "required"
       },
       {
         "sku": "99-9013HG",
