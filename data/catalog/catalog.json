@@ -5,7 +5,7 @@
   "items": [
     {
       "id": "ca-3da40fe515",
-      "name": "Advent IR Wireless Headset, Single Channel, with Auto Shut\u2010Off, Fold Flat Design for Storage, Batter",
+      "name": "Advent IR Wireless Headset, Single Channel, with Auto Shut‐Off, Fold Flat Design for Storage, Batter",
       "sku": "IR1",
       "upc": "",
       "brand": "",
@@ -317,8 +317,8 @@
       "brand": "Install part",
       "category": "Connectors/Parts",
       "subcategory": "A/V Accessories",
-      "price": 119.0,
-      "msrp": 119.0,
+      "price": 119,
+      "msrp": 119,
       "qty": "",
       "kind": "part",
       "showPrice": true,
@@ -351,8 +351,8 @@
       "brand": "Install part",
       "category": "Connectors/Parts",
       "subcategory": "A/V Accessories",
-      "price": 39.0,
-      "msrp": 39.0,
+      "price": 39,
+      "msrp": 39,
       "qty": "",
       "kind": "part",
       "showPrice": true,
@@ -368,8 +368,8 @@
       "brand": "Install part",
       "category": "Connectors/Parts",
       "subcategory": "A/V Accessories",
-      "price": 49.0,
-      "msrp": 49.0,
+      "price": 49,
+      "msrp": 49,
       "qty": "",
       "kind": "part",
       "showPrice": true,
@@ -433,7 +433,7 @@
     },
     {
       "id": "ca-36c48c70a6",
-      "name": "Alliance 250x4 @2\u03a9 Class D Amplifier",
+      "name": "Alliance 250x4 @2Ω Class D Amplifier",
       "sku": "VL2000.4",
       "upc": "",
       "brand": "Alliance",
@@ -469,7 +469,7 @@
     },
     {
       "id": "ca-448a4ab9e3",
-      "name": "Alliance 5-Channel Amplifier 150x4 + 510x1 @2\u03a9",
+      "name": "Alliance 5-Channel Amplifier 150x4 + 510x1 @2Ω",
       "sku": "VL3200.5",
       "upc": "",
       "brand": "Alliance",
@@ -1802,7 +1802,7 @@
     },
     {
       "id": "ca-e83501fc0c",
-      "name": "Audiovox Dual 11.6\u201d Touchscreen Smart TV Monitor System with Single DVD",
+      "name": "Audiovox Dual 11.6” Touchscreen Smart TV Monitor System with Single DVD",
       "sku": "AVXSB11UHD",
       "upc": "",
       "brand": "Audiovox",
@@ -1870,7 +1870,7 @@
     },
     {
       "id": "ca-1f6d49fe0b",
-      "name": "Movies2Go 10.1\u201d Hi-Def Digital LED Backlit Monitor w/ DVD Player",
+      "name": "Movies2Go 10.1” Hi-Def Digital LED Backlit Monitor w/ DVD Player",
       "sku": "VXMTG10",
       "upc": "",
       "brand": "Movies2Go",
@@ -1887,7 +1887,7 @@
     },
     {
       "id": "ca-3a69d097ab",
-      "name": "Movies2Go 13.3\u201d Hi-Def Digital LED Backlit Monitor w/ DVD Player",
+      "name": "Movies2Go 13.3” Hi-Def Digital LED Backlit Monitor w/ DVD Player",
       "sku": "VXMTG13",
       "upc": "",
       "brand": "Movies2Go",
@@ -2298,7 +2298,7 @@
     },
     {
       "id": "ca-2996abdb70",
-      "name": "JVC KW-M875BW 6.8\u201d Digital Multimedia Receiver, CarPlay & Android Auto (Wireless)",
+      "name": "JVC KW-M875BW 6.8” Digital Multimedia Receiver, CarPlay & Android Auto (Wireless)",
       "sku": "KW-M875BW",
       "upc": "",
       "brand": "JVC",
@@ -2315,7 +2315,7 @@
     },
     {
       "id": "ca-e72e0eb8dc",
-      "name": "JVC KW-M690BW 6.8\u201d Digital Multimedia Receiver, CarPlay & Android Auto (Wireless)",
+      "name": "JVC KW-M690BW 6.8” Digital Multimedia Receiver, CarPlay & Android Auto (Wireless)",
       "sku": "KW-M690BW",
       "upc": "",
       "brand": "JVC",
@@ -2332,7 +2332,7 @@
     },
     {
       "id": "ca-74c54cae17",
-      "name": "JVC KW-M695BW 6.8\u201d Digital Multimedia Receiver, CarPlay & Android Auto (Wireless)",
+      "name": "JVC KW-M695BW 6.8” Digital Multimedia Receiver, CarPlay & Android Auto (Wireless)",
       "sku": "KW-M695BW",
       "upc": "",
       "brand": "JVC",
@@ -2776,7 +2776,7 @@
     },
     {
       "id": "ca-afd171c5e6",
-      "name": "Sony 6.95\u201d Apple CarPlay/Android Auto Digital Media Receiver",
+      "name": "Sony 6.95” Apple CarPlay/Android Auto Digital Media Receiver",
       "sku": "XAVAX3200",
       "upc": "",
       "brand": "Sony",
@@ -2793,7 +2793,7 @@
     },
     {
       "id": "ca-55b1a44e82",
-      "name": "Sony 6.95\u201d Digital Media Receiver, CarPlay",
+      "name": "Sony 6.95” Digital Media Receiver, CarPlay",
       "sku": "XAVAX3700",
       "upc": "",
       "brand": "Sony",
@@ -3372,7 +3372,7 @@
     },
     {
       "id": "ca-bbc753cbb8",
-      "name": "Vinland SUBARU FORESTER /WRX/WRX STI 2016\u20132021, 9\" screen",
+      "name": "Vinland SUBARU FORESTER /WRX/WRX STI 2016–2021, 9\" screen",
       "sku": "V13FR109N",
       "upc": "",
       "brand": "Vinland",
@@ -3423,7 +3423,7 @@
     },
     {
       "id": "ca-533af618d4",
-      "name": "Vinland Titan Series Chevrolet Sliverado 2019-2023 / GMC SIERRA 2019-2023 (15.6\u201d)",
+      "name": "Vinland Titan Series Chevrolet Sliverado 2019-2023 / GMC SIERRA 2019-2023 (15.6”)",
       "sku": "T14GM1-15",
       "upc": "",
       "brand": "Vinland",
@@ -3440,7 +3440,7 @@
     },
     {
       "id": "ca-54fd4ca609",
-      "name": "Vinland Titan Series Chevrolet Suburban / Tahoe 2015-2020GMC Yukon / Yukon XL 2015-2020 (14.5\u201d)",
+      "name": "Vinland Titan Series Chevrolet Suburban / Tahoe 2015-2020GMC Yukon / Yukon XL 2015-2020 (14.5”)",
       "sku": "T14GM2-14",
       "upc": "",
       "brand": "Vinland",
@@ -3457,7 +3457,7 @@
     },
     {
       "id": "ca-1ea327a84a",
-      "name": "Vinland Titan Series Ford Explorer 2011-2019 (12.1\u201d)",
+      "name": "Vinland Titan Series Ford Explorer 2011-2019 (12.1”)",
       "sku": "T14FO2-12",
       "upc": "",
       "brand": "Vinland",
@@ -3474,7 +3474,7 @@
     },
     {
       "id": "ca-543da5aba1",
-      "name": "Vinland Titan Series Ford F-150 2015-2020 (12.1\u201d)",
+      "name": "Vinland Titan Series Ford F-150 2015-2020 (12.1”)",
       "sku": "T14FO1-12",
       "upc": "",
       "brand": "Vinland",
@@ -3491,7 +3491,7 @@
     },
     {
       "id": "ca-531163ca27",
-      "name": "Vinland Titan Series Ford Mustang 2015-2023 (9.7\u201d)",
+      "name": "Vinland Titan Series Ford Mustang 2015-2023 (9.7”)",
       "sku": "T14FO3-9",
       "upc": "",
       "brand": "Vinland",
@@ -3508,7 +3508,7 @@
     },
     {
       "id": "ca-8b61232857",
-      "name": "Vinland Titan Series RAM 2019-2024 (13.6\u201d)",
+      "name": "Vinland Titan Series RAM 2019-2024 (13.6”)",
       "sku": "T14RM1-13",
       "upc": "",
       "brand": "Vinland",
@@ -3997,7 +3997,7 @@
     },
     {
       "id": "ca-872f4393d6",
-      "name": "JVC 6\"x9\u201d DR Series 3-Way Coaxial 4-Ohm 500W Carbon Mica Cone Speakers (pair)",
+      "name": "JVC 6\"x9” DR Series 3-Way Coaxial 4-Ohm 500W Carbon Mica Cone Speakers (pair)",
       "sku": "CS-DR6931",
       "upc": "",
       "brand": "JVC",
@@ -4015,7 +4015,7 @@
     },
     {
       "id": "ca-206a93bfd6",
-      "name": "JVC 6\"x9\u201d DR Series 4-Way Coaxial 4-Ohm 550W Speakers (pair)",
+      "name": "JVC 6\"x9” DR Series 4-Way Coaxial 4-Ohm 550W Speakers (pair)",
       "sku": "CS-DR6941",
       "upc": "",
       "brand": "JVC",
@@ -4087,7 +4087,7 @@
     },
     {
       "id": "ca-07b6e84910",
-      "name": "JVC 6\u201dx9\" DF Series 2-Way Coaxial 4-Ohm 400W Speakers (pair)",
+      "name": "JVC 6”x9\" DF Series 2-Way Coaxial 4-Ohm 400W Speakers (pair)",
       "sku": "CS-DF6920",
       "upc": "",
       "brand": "JVC",
@@ -6749,7 +6749,7 @@
     },
     {
       "id": "mem-d8e59644e0",
-      "name": "Memphis PRX 500x1 @1\u03a9 Power Reference Amp",
+      "name": "Memphis PRX 500x1 @1Ω Power Reference Amp",
       "sku": "PRX500.1V2",
       "upc": "",
       "brand": "Memphis",
@@ -6769,7 +6769,7 @@
     },
     {
       "id": "mem-5c1321c8bb",
-      "name": "Memphis PRX 800x1 @1\u03a9 Power Reference Amp",
+      "name": "Memphis PRX 800x1 @1Ω Power Reference Amp",
       "sku": "PRX800.1V2",
       "upc": "",
       "brand": "Memphis",
@@ -6790,7 +6790,7 @@
     },
     {
       "id": "mem-605867d01e",
-      "name": "Memphis PRX 1000x1 @1\u03a9 Power Reference Amp",
+      "name": "Memphis PRX 1000x1 @1Ω Power Reference Amp",
       "sku": "PRX1000.1V2",
       "upc": "",
       "brand": "Memphis",
@@ -6810,7 +6810,7 @@
     },
     {
       "id": "mem-c7f7724e7d",
-      "name": "Memphis PRX 1000x1 @1\u03a9 Power Reference Amp, Limited 250th Edition",
+      "name": "Memphis PRX 1000x1 @1Ω Power Reference Amp, Limited 250th Edition",
       "sku": "76PRX1000.1V2",
       "upc": "",
       "brand": "Memphis",
@@ -6830,7 +6830,7 @@
     },
     {
       "id": "mem-4f263fc437",
-      "name": "Memphis PRX 1500x1 @1\u03a9 Power Reference Amp",
+      "name": "Memphis PRX 1500x1 @1Ω Power Reference Amp",
       "sku": "PRX1500.1V2",
       "upc": "",
       "brand": "Memphis",
@@ -6850,7 +6850,7 @@
     },
     {
       "id": "mem-29aa73b88d",
-      "name": "Memphis PRX 125x4 @2\u03a9 Power Reference Amp",
+      "name": "Memphis PRX 125x4 @2Ω Power Reference Amp",
       "sku": "PRX500.4V2",
       "upc": "",
       "brand": "Memphis",
@@ -6870,7 +6870,7 @@
     },
     {
       "id": "mem-dd866c1829",
-      "name": "Memphis PRX 125x4 @2\u03a9 Power Reference Amp, Limited 250th Edition",
+      "name": "Memphis PRX 125x4 @2Ω Power Reference Amp, Limited 250th Edition",
       "sku": "76PRX500.4V2",
       "upc": "",
       "brand": "Memphis",
@@ -6890,7 +6890,7 @@
     },
     {
       "id": "mem-e5516c002f",
-      "name": "Memphis PRX 125x4 @2\u03a9 / 1000x1 @1\u03a9 Power Reference Amp",
+      "name": "Memphis PRX 125x4 @2Ω / 1000x1 @1Ω Power Reference Amp",
       "sku": "PRX1500.5V2",
       "upc": "",
       "brand": "Memphis",
@@ -6910,7 +6910,7 @@
     },
     {
       "id": "mem-08111a6fbd",
-      "name": "Memphis PRX 100x4 / 400x1 @2\u03a9 Power Reference Amp",
+      "name": "Memphis PRX 100x4 / 400x1 @2Ω Power Reference Amp",
       "sku": "PRX800.5V2",
       "upc": "",
       "brand": "Memphis",
@@ -6931,7 +6931,7 @@
     },
     {
       "id": "mem-487fa787ec",
-      "name": "Memphis MOJO Pro 200x4 @2\u03a9 Amp",
+      "name": "Memphis MOJO Pro 200x4 @2Ω Amp",
       "sku": "MJP800.4",
       "upc": "",
       "brand": "Memphis",
@@ -6952,7 +6952,7 @@
     },
     {
       "id": "mem-48067b6ea3",
-      "name": "Memphis MOJO Pro 750x1 @1\u03a9 Amp",
+      "name": "Memphis MOJO Pro 750x1 @1Ω Amp",
       "sku": "MJP750.1",
       "upc": "",
       "brand": "Memphis",
@@ -6973,7 +6973,7 @@
     },
     {
       "id": "mem-ea6c2e42d2",
-      "name": "Memphis MOJO Pro 1000x1 @1\u03a9 Amp",
+      "name": "Memphis MOJO Pro 1000x1 @1Ω Amp",
       "sku": "MJP1000.1",
       "upc": "",
       "brand": "Memphis",
@@ -6994,7 +6994,7 @@
     },
     {
       "id": "mem-f21510a0aa",
-      "name": "Memphis MOJO Pro 1500x1 @1\u03a9 Amp",
+      "name": "Memphis MOJO Pro 1500x1 @1Ω Amp",
       "sku": "MJP1500.1",
       "upc": "",
       "brand": "Memphis",
@@ -7015,7 +7015,7 @@
     },
     {
       "id": "mem-ef2ec6ae38",
-      "name": "Memphis MOJO Pro 2000x1 @1\u03a9 Amp",
+      "name": "Memphis MOJO Pro 2000x1 @1Ω Amp",
       "sku": "MJP2000.1",
       "upc": "",
       "brand": "Memphis",
@@ -7035,7 +7035,7 @@
     },
     {
       "id": "mem-8268ade90d",
-      "name": "Memphis MOJO Pro 3000x1 @1\u03a9 Amp",
+      "name": "Memphis MOJO Pro 3000x1 @1Ω Amp",
       "sku": "MJP3000.1",
       "upc": "",
       "brand": "Memphis",
@@ -7055,7 +7055,7 @@
     },
     {
       "id": "mem-9a0c36f2c3",
-      "name": "Memphis SRX 250x1 @2\u03a9 Street Reference Amp",
+      "name": "Memphis SRX 250x1 @2Ω Street Reference Amp",
       "sku": "SRX300.1V",
       "upc": "",
       "brand": "Memphis",
@@ -7075,7 +7075,7 @@
     },
     {
       "id": "mem-9d935d35f7",
-      "name": "Memphis SRX 600x1 @1\u03a9 Street Reference Amp",
+      "name": "Memphis SRX 600x1 @1Ω Street Reference Amp",
       "sku": "SRX600.1V",
       "upc": "",
       "brand": "Memphis",
@@ -7096,7 +7096,7 @@
     },
     {
       "id": "mem-7a3f60ec3d",
-      "name": "Memphis SRX 1200x1 @1\u03a9 Street Reference Amp",
+      "name": "Memphis SRX 1200x1 @1Ω Street Reference Amp",
       "sku": "SRX1200.1V",
       "upc": "",
       "brand": "Memphis",
@@ -7116,7 +7116,7 @@
     },
     {
       "id": "mem-77851a908c",
-      "name": "Memphis SRX 75x4 @2\u03a9 Street Reference Amp",
+      "name": "Memphis SRX 75x4 @2Ω Street Reference Amp",
       "sku": "SRX300.4V",
       "upc": "",
       "brand": "Memphis",
@@ -7136,7 +7136,7 @@
     },
     {
       "id": "mem-b40cae3c35",
-      "name": "Memphis SE 85x4 @2\u03a9 Street Edge Amp",
+      "name": "Memphis SE 85x4 @2Ω Street Edge Amp",
       "sku": "SE1200.4V2",
       "upc": "",
       "brand": "Memphis",
@@ -7157,7 +7157,7 @@
     },
     {
       "id": "mem-b39024fa1f",
-      "name": "Memphis SE 250x1 @2\u03a9 Street Edge Amp",
+      "name": "Memphis SE 250x1 @2Ω Street Edge Amp",
       "sku": "SE1000.1V2",
       "upc": "",
       "brand": "Memphis",
@@ -7177,7 +7177,7 @@
     },
     {
       "id": "mem-631b31aa43",
-      "name": "Memphis SE 570x1 @1\u03a9 Street Edge Amp",
+      "name": "Memphis SE 570x1 @1Ω Street Edge Amp",
       "sku": "SE2000.1V2",
       "upc": "",
       "brand": "Memphis",
@@ -7198,7 +7198,7 @@
     },
     {
       "id": "mem-68fa65b798",
-      "name": "Memphis SE 800x1 @1\u03a9 Street Edge Amp",
+      "name": "Memphis SE 800x1 @1Ω Street Edge Amp",
       "sku": "SE3200.1V2",
       "upc": "",
       "brand": "Memphis",
@@ -7314,7 +7314,7 @@
     },
     {
       "id": "mem-ad5859be05",
-      "name": "Memphis Load Generator \u2014 non-Chrysler vehicles",
+      "name": "Memphis Load Generator — non-Chrysler vehicles",
       "sku": "MLOAD",
       "upc": "",
       "brand": "Memphis",
@@ -7333,7 +7333,7 @@
     },
     {
       "id": "mem-c981e316ca",
-      "name": "Memphis 60 Ohm Load \u2014 2018+ Dodge/Chrysler/Jeep/Maserati premium systems",
+      "name": "Memphis 60 Ohm Load — 2018+ Dodge/Chrysler/Jeep/Maserati premium systems",
       "sku": "MLOAD60",
       "upc": "",
       "brand": "Memphis",
@@ -8864,7 +8864,7 @@
     },
     {
       "id": "mem-6f18d7eb5d",
-      "name": "Memphis Dual 8 Mini Mojo 2007\u2013Current GMC/Chevy Crew Cab",
+      "name": "Memphis Dual 8 Mini Mojo 2007–Current GMC/Chevy Crew Cab",
       "sku": "MJMECHEV8D1V2",
       "upc": "",
       "brand": "Memphis",
@@ -8883,7 +8883,7 @@
     },
     {
       "id": "mem-d823c966e3",
-      "name": "Memphis Dual 8 Mini Mojo Ford 2009\u20132019 F-150 SuperCrew",
+      "name": "Memphis Dual 8 Mini Mojo Ford 2009–2019 F-150 SuperCrew",
       "sku": "MJMEFORD8D1V2",
       "upc": "",
       "brand": "Memphis",
@@ -8921,7 +8921,7 @@
     },
     {
       "id": "mem-7412acc15d",
-      "name": "Memphis Dual 8 Mini Mojo 2002\u20132018 Dodge Quad Cab",
+      "name": "Memphis Dual 8 Mini Mojo 2002–2018 Dodge Quad Cab",
       "sku": "MJMERAM8D1V3",
       "upc": "",
       "brand": "Memphis",
@@ -9169,7 +9169,7 @@
     },
     {
       "id": "mem-d89eae12f6",
-      "name": "Memphis Bluetooth Streaming Accessory \u2014 No Controls",
+      "name": "Memphis Bluetooth Streaming Accessory — No Controls",
       "sku": "SBT1",
       "upc": "",
       "brand": "Memphis",
@@ -9226,7 +9226,7 @@
     },
     {
       "id": "mem-637ef1957e",
-      "name": "Memphis Marine 6ch Amp 90x4 + 300x2 @2\u03a9",
+      "name": "Memphis Marine 6ch Amp 90x4 + 300x2 @2Ω",
       "sku": "MM900.6V",
       "upc": "",
       "brand": "Memphis",
@@ -9246,7 +9246,7 @@
     },
     {
       "id": "mem-6c71f1c5f7",
-      "name": "Memphis Marine 4ch Amp 125x4 @2\u03a9",
+      "name": "Memphis Marine 4ch Amp 125x4 @2Ω",
       "sku": "MM500.4V",
       "upc": "",
       "brand": "Memphis",
@@ -9266,7 +9266,7 @@
     },
     {
       "id": "mem-faeda29a4e",
-      "name": "Memphis Marine 2ch Amp 300x2 @2\u03a9",
+      "name": "Memphis Marine 2ch Amp 300x2 @2Ω",
       "sku": "MM600.2V",
       "upc": "",
       "brand": "Memphis",
@@ -9286,7 +9286,7 @@
     },
     {
       "id": "mem-df94e35e86",
-      "name": "Memphis Powersports 75x2 @2\u03a9, 8V\u201324V",
+      "name": "Memphis Powersports 75x2 @2Ω, 8V–24V",
       "sku": "MX150.2-24V",
       "upc": "",
       "brand": "Memphis",
@@ -9306,7 +9306,7 @@
     },
     {
       "id": "mem-5f487a1204",
-      "name": "Memphis Powersports 100x4 @2\u03a9",
+      "name": "Memphis Powersports 100x4 @2Ω",
       "sku": "MX400.4",
       "upc": "",
       "brand": "Memphis",
@@ -9326,7 +9326,7 @@
     },
     {
       "id": "mem-c733046c09",
-      "name": "Memphis Powersports 200x4 @2\u03a9",
+      "name": "Memphis Powersports 200x4 @2Ω",
       "sku": "MX800.4",
       "upc": "",
       "brand": "Memphis",
@@ -9523,7 +9523,7 @@
     },
     {
       "id": "mem-8b2e3462be",
-      "name": "Memphis OEM Rep 6.5\" Marine Speaker \u2014 Black w/ Blue LED",
+      "name": "Memphis OEM Rep 6.5\" Marine Speaker — Black w/ Blue LED",
       "sku": "MXA602SLB",
       "upc": "",
       "brand": "Memphis",
@@ -9543,7 +9543,7 @@
     },
     {
       "id": "mem-62487a2d6c",
-      "name": "Memphis OEM Rep 6.5\" Marine Speaker \u2014 White w/ Blue LED",
+      "name": "Memphis OEM Rep 6.5\" Marine Speaker — White w/ Blue LED",
       "sku": "MXA602SLW",
       "upc": "",
       "brand": "Memphis",
