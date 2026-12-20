@@ -1,7 +1,7 @@
 {
   "shop": "Hotwired Car Audio",
   "note": "Public quote-builder parts catalog. Customer prices (MSRP; Memphis at MAP). No costs.",
-  "count": 790,
+  "count": 789,
   "items": [
     {
       "id": "ca-3da40fe515",
@@ -2715,23 +2715,6 @@
       "subcategory": "Radios",
       "price": 599.99,
       "msrp": 599.99,
-      "qty": "",
-      "kind": "part",
-      "showPrice": true,
-      "laborNote": null,
-      "taxable": true,
-      "market": "car"
-    },
-    {
-      "id": "ca-7d8a27fa79",
-      "name": "Sony 6.95\" Flush Mount Wireless Apple CarPlay/Android Auto",
-      "sku": "XAVAX6000",
-      "upc": "",
-      "brand": "Sony",
-      "category": "Stereos/Headunits",
-      "subcategory": "Radios",
-      "price": 699.99,
-      "msrp": 699.99,
       "qty": "",
       "kind": "part",
       "showPrice": true,
